@@ -59,6 +59,9 @@ Every file in `teardowns/` follows this shape:
 | [MCP1 by Appwrite](teardowns/mcp1.md) | Product Hunt, founder forum post | One URL for every MCP server |
 | [Arcjet AI security models](teardowns/arcjet-ai-security-models.md) | Press release, Product Hunt | Three moons, one job each |
 | [craft-anything](teardowns/craft-anything.md) | GitHub, word of mouth | Study it, rebuild it, check it |
+| [Pulsar](teardowns/pulsar.md) | Show HN, GitHub | Let your agents talk to each other |
+| [StarSling](teardowns/starsling.md) | Launch HN, YC | CI that improves itself as agents ship more |
+| [Gemini 4 Neon](teardowns/gemini-4-neon.md) | Google blog, API, Antigravity | Carbon quality at Flash speeds |
 
 ## Contributing
 
