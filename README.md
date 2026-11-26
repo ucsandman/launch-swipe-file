@@ -62,6 +62,7 @@ Every file in `teardowns/` follows this shape:
 | [Pulsar](teardowns/pulsar.md) | Show HN, GitHub | Let your agents talk to each other |
 | [StarSling](teardowns/starsling.md) | Launch HN, YC | CI that improves itself as agents ship more |
 | [Gemini 4 Neon](teardowns/gemini-4-neon.md) | Google blog, API, Antigravity | Carbon quality at Flash speeds |
+| [Beacon](teardowns/beacon.md) | Product Hunt, funding announcement | A problem solved by one agent should not be relearned by another |
 
 ## Contributing
 
