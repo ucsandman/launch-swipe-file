@@ -63,6 +63,9 @@ Every file in `teardowns/` follows this shape:
 | [StarSling](teardowns/starsling.md) | Launch HN, YC | CI that improves itself as agents ship more |
 | [Gemini 4 Neon](teardowns/gemini-4-neon.md) | Google blog, API, Antigravity | Carbon quality at Flash speeds |
 | [Beacon](teardowns/beacon.md) | Product Hunt, funding announcement | A problem solved by one agent should not be relearned by another |
+| [Onlook](teardowns/onlook.md) | Launch HN, open-source relaunch | Design directly in code, with your own agent, on your own repo |
+| [Claude Ship](teardowns/claude-ship.md) | Press, docs, Claude Code | The agent that changes code never approves it |
+| [Omi CLI](teardowns/omi-cli.md) | Product Hunt | A coding agent that keeps working after you close the terminal |
 
 ## Contributing
 
