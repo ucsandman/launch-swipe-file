@@ -66,6 +66,7 @@ Every file in `teardowns/` follows this shape:
 | [Onlook](teardowns/onlook.md) | Launch HN, open-source relaunch | Design directly in code, with your own agent, on your own repo |
 | [Claude Ship](teardowns/claude-ship.md) | Press, docs, Claude Code | The agent that changes code never approves it |
 | [Omi CLI](teardowns/omi-cli.md) | Product Hunt | A coding agent that keeps working after you close the terminal |
+| [OpenClaw](teardowns/openclaw.md) | Open-source release, 2.0 launch, press | The agent that never stops, and hands off with context intact |
 
 ## Contributing
 
