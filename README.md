@@ -70,6 +70,7 @@ Every file in `teardowns/` follows this shape:
 | [Pippin](teardowns/pippin.md) | Show HN | Answer your agents from your phone |
 | [Friday](teardowns/friday.md) | Product Hunt | When Claude hits its limit, your task keeps going |
 | [GoModel](teardowns/gomodel.md) | Show HN | One endpoint, 39 providers, 2.3 ms of overhead |
+| [Claude Code](teardowns/claude-code.md) | Research preview, GA at Code with Claude, blog | The terminal agent that made context limits everyone's problem |
 
 ## Contributing
 
