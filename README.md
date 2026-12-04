@@ -67,6 +67,9 @@ Every file in `teardowns/` follows this shape:
 | [Claude Ship](teardowns/claude-ship.md) | Press, docs, Claude Code | The agent that changes code never approves it |
 | [Omi CLI](teardowns/omi-cli.md) | Product Hunt | A coding agent that keeps working after you close the terminal |
 | [OpenClaw](teardowns/openclaw.md) | Open-source release, 2.0 launch, press | The agent that never stops, and hands off with context intact |
+| [Pippin](teardowns/pippin.md) | Show HN | Answer your agents from your phone |
+| [Friday](teardowns/friday.md) | Product Hunt | When Claude hits its limit, your task keeps going |
+| [GoModel](teardowns/gomodel.md) | Show HN | One endpoint, 39 providers, 2.3 ms of overhead |
 
 ## Contributing
 
