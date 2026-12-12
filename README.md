@@ -75,6 +75,7 @@ Every file in `teardowns/` follows this shape:
 | [Linear Workbench](teardowns/linear-workbench.md) | Orbit event, opt-in beta | The dispatch desk for all your agents |
 | [Grok Build Multiplayer](teardowns/grok-build-multiplayer.md) | Changelog, mention cutover | The coding agent becomes a team tool |
 | [Wiz Dev Companion](teardowns/wiz-dev-companion.md) | Public preview, four agent platforms | Security inside the session, not after it closes |
+| [Conductor](teardowns/conductor.md) | Mac app, Meta acquisition, shutdown reversal | The board above the harnesses, and the handoff it does not do |
 
 ## Contributing
 
