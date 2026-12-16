@@ -76,6 +76,7 @@ Every file in `teardowns/` follows this shape:
 | [Grok Build Multiplayer](teardowns/grok-build-multiplayer.md) | Changelog, mention cutover | The coding agent becomes a team tool |
 | [Wiz Dev Companion](teardowns/wiz-dev-companion.md) | Public preview, four agent platforms | Security inside the session, not after it closes |
 | [Conductor](teardowns/conductor.md) | Mac app, Meta acquisition, shutdown reversal | The board above the harnesses, and the handoff it does not do |
+| [Cline](teardowns/cline.md) | Open-source release, funding announcement, grant program | Free agent, checkpoints for undo, and the handoff past the session it does not do |
 
 ## Contributing
 
