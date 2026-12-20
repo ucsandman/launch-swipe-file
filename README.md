@@ -77,6 +77,10 @@ Every file in `teardowns/` follows this shape:
 | [Wiz Dev Companion](teardowns/wiz-dev-companion.md) | Public preview, four agent platforms | Security inside the session, not after it closes |
 | [Conductor](teardowns/conductor.md) | Mac app, Meta acquisition, shutdown reversal | The board above the harnesses, and the handoff it does not do |
 | [Cline](teardowns/cline.md) | Open-source release, funding announcement, grant program | Free agent, checkpoints for undo, and the handoff past the session it does not do |
+| [Grad](teardowns/grad.md) | Show HN, GitHub | Train the small model your traces already describe |
+| [AMDA](teardowns/amda.md) | Show HN, GitHub | 10 MB against a 25 GB stack |
+| [Perplexity for Engineering](teardowns/perplexity-for-engineering.md) | X announcement, Mac app and CLI | The harness is the product, the model is replaceable |
+| [Aider](teardowns/aider.md) | GitHub, HN, steady releases | Git commits are the memory, and the why still does not transfer |
 
 ## Contributing
 
