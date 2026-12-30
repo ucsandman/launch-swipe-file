@@ -81,6 +81,7 @@ Every file in `teardowns/` follows this shape:
 | [AMDA](teardowns/amda.md) | Show HN, GitHub | 10 MB against a 25 GB stack |
 | [Perplexity for Engineering](teardowns/perplexity-for-engineering.md) | X announcement, Mac app and CLI | The harness is the product, the model is replaceable |
 | [Aider](teardowns/aider.md) | GitHub, HN, steady releases | Git commits are the memory, and the why still does not transfer |
+| [Goose](teardowns/goose.md) | Open-source release, AAIF founding project | The neutral agent, and the session record that stays inside it |
 
 ## Contributing
 
