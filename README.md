@@ -82,6 +82,13 @@ Every file in `teardowns/` follows this shape:
 | [Perplexity for Engineering](teardowns/perplexity-for-engineering.md) | X announcement, Mac app and CLI | The harness is the product, the model is replaceable |
 | [Aider](teardowns/aider.md) | GitHub, HN, steady releases | Git commits are the memory, and the why still does not transfer |
 | [Goose](teardowns/goose.md) | Open-source release, AAIF founding project | The neutral agent, and the session record that stays inside it |
+| [Ravens](teardowns/ravens.md) | Show HN | Start it in one AI, finish it in another, for free |
+| [21st](teardowns/21st.md) | Relaunch, X video, Product Hunt #1 | Your coding agent has no taste |
+| [Devin Mobile](teardowns/devin-mobile.md) | Waitlist beta, App Store launch, press | Assign, answer, review, and merge from your phone |
+| [Gemini CLI](teardowns/gemini-cli.md) | Open-source release, Antigravity transition | 1,000 free requests a day, then the harness moved and the work did not |
+| [Arcee Taskling](teardowns/arcee-taskling.md) | X launch post, free beta | Your agents are waiting on you, bring the plan you already pay for |
+| [Chord](teardowns/chord.md) | Show HN | Complete product, category-acronym title, 9 points |
+| [Inferrax](teardowns/inferrax.md) | Show HN, GitHub | 95B MoE in 23 GiB, with the receipts in the repo |
 
 ## Contributing
 
