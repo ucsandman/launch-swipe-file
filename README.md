@@ -89,6 +89,7 @@ Every file in `teardowns/` follows this shape:
 | [Arcee Taskling](teardowns/arcee-taskling.md) | X launch post, free beta | Your agents are waiting on you, bring the plan you already pay for |
 | [Chord](teardowns/chord.md) | Show HN | Complete product, category-acronym title, 9 points |
 | [Inferrax](teardowns/inferrax.md) | Show HN, GitHub | 95B MoE in 23 GiB, with the receipts in the repo |
+| [Wisp](teardowns/wisp.md) | Show HN, GitHub | Move the live session between machines, inside one daemon |
 
 ## Contributing
 
